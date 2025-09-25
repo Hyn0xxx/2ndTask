@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма регистрации и список гиперссылок</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header id="site-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <img src="https://i.pinimg.com/736x/16/4e/cb/164ecbe3367a5506ffe0c059950100bf.jpg" alt="Логотип сайта" class="logo">
+                    <h1 class="site-title">Название сайта</h1>
+                </div>
+                <nav id="main-nav">
+                    <ul>
+                        <li><a href="#">Ссылка меню 1</a></li>
+                        <li><a href="#">Ссылка 2</a></li>
+                        <li><a href="#">Ссылка 3</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="container">
+        <!-- Список гиперссылок -->
+        <section id="links-section">
+            <h2>Список гиперссылок</h2>
+            
+            <ul class="links-list">
+                <li>
+                    <a href="http://kubsu.ru">Абсолютная гиперссылка на главную страницу сайта kubsu.ru</a>
+                </li>
+
+                <li>
+                    <a href="https://kubsu.ru">Абсолютная гиперссылка на kubsu.ru с HTTPS</a>
+                </li>
+
+                <li>
+                    <a href="https://kubsu.ru">
+                        <img src="https://i.pinimg.com/736x/14/94/f3/1494f306abdaf11f74c1cf1efc7fd94a.jpg" alt="Ссылка-изображение на kubsu.ru">
+                    </a>
+                </li>
+
+                <li>
+                    <a href="D:\HTMLfiles\insidepage.html">Сокращенная ссылка на внутреннюю страницу</a>
+                </li>
+
+                <li>
+                    <a href="file:///D:/HTMLfiles/usite.html">Сокращенная ссылка на главную страницу</a>
+                </li>
+
+                <li>
+                    <a href="#fragment-section">Ссылка на фрагмент текущей страницы</a>
+                </li>
+
+                <li>
+                    <a href="https://example.com/search?category=books&author=tolstoy&year=2024">Ссылка с тремя параметрами в URL</a>
+                </li>
+
+                <li>
+                    <a href="https://example.com/user/profile?id=12345">Ссылка с параметром id в URL</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Относительная ссылка на страницу в текущем каталоге</a>
+                </li>
+
+                <li>
+                    <a href="about/link.html">Относительная ссылка на страницу в каталоге about</a>
+                </li>
+
+                <li>
+                    <a href="D:\HTMLfiles\admin.html">Относительная ссылка на страницу в каталоге уровнем выше</a>
+                </li>
+
+                <li>
+                    <a href="../../config.html">Относительная ссылка на страницу в каталоге двумя уровнями выше</a>
+                </li>
+
+                <li>
+                    <p>Тут определённо находится <a href="https://kubsu.ru">контекстная ссылка</a> на официальный сайт КубГУ.</p>
+                </li>
+
+                <li>
+                    <a href="https://developer.mozilla.org/ru/docs/Web/HTML/Element/a#attributes">Ссылка на фрагмент страницы MDN (раздел Attributes)</a>
+                </li>
+
+                <li>
+                    <div class="image-map-container">
+                        <img src="https://tr.rbxcdn.com/180DAY-3e8e96ff45877dd45e1d23f9e3283836/420/420/Hat/Webp/noFilter" alt="Пример image map" usemap="#examplemap">
+                        <map name="examplemap">
+                            <area shape="circle" coords="60,125,50" href="https://example.com" alt="Круглая область - Example">
+                        </map>
+                    </div>
+                </li>
+
+                <li>
+                    <a href="">Ссылка с пустым href (обновляет текущую страницу)</a>
+                </li>
+
+                <li>
+                    <a>Ссылка без href (ведет себя как обычный текст)</a>
+                </li>
+
+                <li>
+                    <a href="https://example.com/private" rel="nofollow">Ссылка с rel="nofollow" (запрет перехода для поисковиков)</a>
+                </li>
+
+                <li>
+                    <a href="https://example.com/noindex" rel="noindex">Ссылка с rel="noindex" (запрет индексации)</a>
+                </li>
+
+                <li>
+                    <ol>
+                        <li><a href="https://kubsu.ru" title="Официальный сайт Кубанского государственного университета">KUBSU.ru</a></li>
+                        <li><a href="https://kubsu.ru/university" title="Информация об университете">Об университете</a></li>
+                        <li><a href="https://kubsu.ru/education" title="Образовательные программы">Образование</a></li>
+                    </ol>
+                </li>
+
+                <li>
+                    <a href="ftp://username:password@ftp.example.com/public/file.txt">FTP ссылка с авторизацией (username:password)</a>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Таблица -->
+        <section id="table-section">
+            <h2>Таблица</h2>
+            <table id="data-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Наименование</th>
+                        <th>Категория</th>
+                        <th>Цена</th>
+                        <th>Количество</th>
+                        <th>Статус</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>001</td>
+                        <td>Ноутбук ASUS</td>
+                        <td>Электроника</td>
+                        <td>75000 руб.</td>
+                        <td>5</td>
+                        <td>В наличии</td>
+                    </tr>
+                    <tr>
+                        <td>002</td>
+                        <td>Смартфон Samsung</td>
+                        <td>Электроника</td>
+                        <td>35000 руб.</td>
+                        <td>12</td>
+                        <td>В наличии</td>
+                    </tr>
+                    <tr>
+                        <td>003</td>
+                        <td colspan="2">Книга "Программирование на Python"</td>
+                        <td>1500 руб.</td>
+                        <td>0</td>
+                        <td>Нет в наличии</td>
+                    </tr>
+                    <tr>
+                        <td>004</td>
+                        <td>Наушники Sony</td>
+                        <td>Аксессуары</td>
+                        <td>12000 руб.</td>
+                        <td>8</td>
+                        <td>В наличии</td>
+                    </tr>
+                    <tr>
+                        <td>005</td>
+                        <td>Монитор Dell</td>
+                        <td>Электроника</td>
+                        <td>25000 руб.</td>
+                        <td>3</td>
+                        <td>В наличии</td>
+                    </tr>
+                    <tr>
+                        <td>006</td>
+                        <td rowspan="2">Офисная мебель</td>
+                        <td>Стол компьютерный</td>
+                        <td>8000 руб.</td>
+                        <td>7</td>
+                        <td>В наличии</td>
+                    </tr>
+                    <tr>
+                        <td>007</td>
+                        <td>Кресло офисное</td>
+                        <td>12000 руб.</td>
+                        <td>4</td>
+                        <td>В наличии</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Форма регистрации -->
+        <section id="registration-form-section">
+            <h2>Форма регистрации</h2>
+            <div class="registration-form">
+                <form action="URL_отправки_данных" method="post">
+                    <div class="form-group">
+                        <label for="fio">ФИО <span class="required">*</span></label>
+                        <input type="text" id="fio" name="fio" required placeholder="Введите ваше ФИО">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Телефон <span class="required">*</span></label>
+                        <input type="tel" id="phone" name="phone" required placeholder="Введите ваш телефон">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" required placeholder="Введите вашу почту">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="birthdate">Дата рождения <span class="required">*</span></label>
+                        <input type="date" id="birthdate" name="birthdate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Пол <span class="required">*</span></label>
+                        <div class="radio-group">
+                            <input type="radio" id="male" name="gender" value="male" required>
+                            <label for="male">Мужской</label>
+                        </div>
+                        <div class="radio-group">
+                            <input type="radio" id="female" name="gender" value="female">
+                            <label for="female">Женский</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="languages">Любимый язык программирования</label>
+                        <select id="languages" name="languages" multiple size="5">
+                            <option value="pascal">Pascal</option>
+                            <option value="c">C</option>
+                            <option value="cpp">C++</option>
+                            <option value="javascript">JavaScript</option>
+                            <option value="php">PHP</option>
+                            <option value="python">Python</option>
+                            <option value="java">Java</option>
+                            <option value="haskel">Haskel</option>
+                            <option value="clojure">Clojure</option>
+                            <option value="prolog">Prolog</option>
+                            <option value="scala">Scala</option>
+                        </select>
+                        <div><small>Для множественного выбора удерживайте Ctrl (Cmd на Mac)</small></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bio">Биография</label>
+                        <textarea id="bio" name="bio" placeholder="Расскажите о себе"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="contract" name="contract" required>
+                            <label for="contract">С контрактом ознакомлен(а) <span class="required">*</span></label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <button type="submit">Сохранить</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Фрагмент страницы -->
+        <div id="fragment-section" class="fragment">
+            <h2>Фрагмент страницы</h2>
+            <p>Целевой раздел для ссылки №6.</p>
+            <p><a href="#">Вернуться к началу страницы</a></p>
+        </div>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer id="site-footer">
+        <div class="container">
+            <p> (с) Сергей Синица</p>
+        </div>
+    </footer>
+</body>
+</html>
